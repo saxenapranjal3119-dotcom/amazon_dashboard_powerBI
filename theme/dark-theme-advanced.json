@@ -1,0 +1,37 @@
+{
+  "name": "Amazon Dark Analytics (Advanced)",
+  "dataColors": [
+    "#5AA9FF",
+    "#8B5CF6",
+    "#22C55E",
+    "#F59E0B",
+    "#F43F5E",
+    "#14B8A6",
+    "#A3E635",
+    "#38BDF8"
+  ],
+  "background": "#0F1115",
+  "foreground": "#E6EAF2",
+  "tableAccent": "#5AA9FF",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#171A21" } },
+            "transparency": 0
+          }
+        ],
+        "title": [
+          {
+            "show": true,
+            "fontColor": { "solid": { "color": "#E6EAF2" } },
+            "fontSize": "12",
+            "fontFamily": "Segoe UI"
+          }
+        ]
+      }
+    }
+  }
+}

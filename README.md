@@ -39,10 +39,21 @@ amazon-powerbi-dashboard/
 
 ## Dark Theme Usage (Power BI Desktop)
 
+**Important:** Use **Browse for themes**, not **Import a custom visual**.  
+Choosing the wrong menu causes **"Invalid visual file"**.
+
 1. Open Power BI Desktop.
-2. Go to `View` -> `Themes` -> `Browse for themes`.
-3. Select `theme/dark-theme.json`.
-4. Apply and customize visuals as needed.
+2. Go to **View** → **Themes** → **Browse for themes** (not "Import a custom visual").
+3. Select `theme/dark-theme.json` from this project folder.
+4. After import, set report canvas: **Format** (paint roller) → **Page background** → `#0F1115`.
+5. Optional: try `theme/dark-theme-advanced.json` only if the basic theme imports successfully.
+
+### If you still see "Invalid visual file"
+
+- Confirm the file ends in `.json` (not `.html` or `.md`).
+- Download from: `C:\Users\ASUS\amazon-powerbi-dashboard\theme\dark-theme.json`
+- Do not import `docs/index.html`, `README.md`, or `report/.gitkeep`.
+- Update Power BI Desktop to the latest version, then retry.
 
 ## Starter Measures
 
