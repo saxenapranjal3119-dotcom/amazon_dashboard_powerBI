@@ -50,20 +50,44 @@
   <body>
     <div class="wrap">
       <h1>Amazon Sales Dashboard</h1>
-      <p>Replace the iframe src with your Power BI publish/embed URL.</p>
-      <div class="card">
+      <p>
+        The dashboard appears here after you publish from Power BI Desktop and paste
+        your <strong>Publish to web</strong> link below.
+      </p>
+      <div class="card" id="embed-card">
+        <p id="embed-placeholder">
+          No live report yet. In Power BI Desktop: build the report, then
+          <strong>File → Publish to web</strong>, copy the link, and set
+          <code>POWER_BI_EMBED_URL</code> in this file (or ask to have it updated in
+          the repo).
+        </p>
         <iframe
+          id="powerbi-embed"
           title="Power BI Dashboard"
-          src="https://app.powerbi.com/view?r=REPLACE_WITH_YOUR_PUBLISH_URL"
+          src=""
           allowfullscreen="true"
+          hidden
         ></iframe>
       </div>
       <p>
         Repository:
-        <a href="https://github.com/your-username/amazon-powerbi-dashboard"
-          >github.com/your-username/amazon-powerbi-dashboard</a
+        <a href="https://github.com/saxenapranjal3119-dotcom/amazon_dashboard_powerBI"
+          >github.com/saxenapranjal3119-dotcom/amazon_dashboard_powerBI</a
         >
       </p>
+      <script>
+        // Paste your publish link here after Power BI → File → Publish to web
+        const POWER_BI_EMBED_URL = "";
+
+        const iframe = document.getElementById("powerbi-embed");
+        const placeholder = document.getElementById("embed-placeholder");
+
+        if (POWER_BI_EMBED_URL && POWER_BI_EMBED_URL.includes("powerbi.com")) {
+          iframe.src = POWER_BI_EMBED_URL;
+          iframe.hidden = false;
+          placeholder.hidden = true;
+        }
+      </script>
     </div>
   </body>
 </html>

@@ -77,14 +77,26 @@ Typical flow:
 3. Copy the share/embed link.
 4. Add the link to this README and optionally GitHub Pages.
 
-## Optional: Add Embed Section
+## Fix: "Content isn't available" on GitHub Pages
+
+That message means the **Power BI report is not published yet** (or the embed URL is still a placeholder).
+
+1. Build your report in Power BI Desktop and save `report/Amazon_Dashboard.pbix`.
+2. In Power BI Desktop: **File → Publish to web** (only for non-sensitive / public data).
+3. Copy the link (looks like `https://app.powerbi.com/view?r=...`).
+4. Open `docs/index.html`, set `POWER_BI_EMBED_URL` to that link, commit, and push.
+5. Wait 1–2 minutes for GitHub Pages to refresh.
+
+Live site: [https://saxenapranjal3119-dotcom.github.io/amazon_dashboard_powerBI/](https://saxenapranjal3119-dotcom.github.io/amazon_dashboard_powerBI/)
+
+## Optional: Add Embed Section in README
 
 After publishing, add:
 
 ```md
 ## Live Dashboard
 
-[Open Dashboard](https://app.powerbi.com/...)
+[Open Dashboard](https://app.powerbi.com/view?r=YOUR_ID)
 ```
 
 ## Notes
